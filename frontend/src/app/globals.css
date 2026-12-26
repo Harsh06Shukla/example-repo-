@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #F6F7F2;
+  color: #1B2218;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #ECEFE4;
+}
+::-webkit-scrollbar-thumb {
+  background: #C1CBAE;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8FA074;
+}
+
+.travel-hatch {
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(217, 119, 6, 0.25),
+    rgba(217, 119, 6, 0.25) 4px,
+    rgba(254, 243, 199, 0.85) 4px,
+    rgba(254, 243, 199, 0.85) 8px
+  );
+}
